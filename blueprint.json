@@ -12,16 +12,21 @@
     "border_radius": "rounded-2xl"
   },
   "seo": {
-    "title": "Hvilken uge er det? Ugenummer i dag | DinUge.dk",
-    "description": "Hvilket ugenummer er det i dag? Se det aktuelle ugenummer lige nu på DinUge.dk. Hurtig ugeberegner, danske helligdage, ferieoversigt og komplet kalender for 2026.",
+    "title": "Hvilken uge er det? Se ugenummer i dag (2026/2027) | DinUge.dk",
+    "description": "Hvilken uge er det i dag? Se det aktuelle ugenummer, om det er lige eller ulige uge, samt overskuelig kalender med ugenumre, helligdage og skoleferier.",
     "keywords": [
-      "ugenummer",
       "hvilken uge er det",
-      "uge nummer i dag",
+      "ugenummer",
+      "ugenummer i dag",
       "hvilken uge er vi i",
+      "lige eller ulige uge",
+      "kalender med ugenumre",
+      "danske helligdage 2026",
+      "skoleferier 2026",
       "ugenr",
-      "din uge",
-      "kalender 2026"
+      "53 uger i 2026",
+      "iso 8601 uger",
+      "din uge"
     ],
     "author": "DinUge.dk",
     "canonical_url": "https://dinuge.dk/",

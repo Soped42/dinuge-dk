@@ -3,18 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title id="meta-title">Hvilken uge er det? Aktuel uge og 3-måneders kalender | DinUge.dk</title>
-    <meta name="description" id="meta-description" content="Se det aktuelle ugenummer og en 3-måneders kalender med ugenumre, helligdage og skoleferier. Opret aftaler og download .ics kalenderinvitation.">
-    <meta name="keywords" content="ugenummer, week number, hvilken uge er det, calendar with week numbers, danske helligdage 2026, skoleferier, ics calendar invite">
+    <title id="meta-title">Hvilken uge er det? Se ugenummer i dag (2026/2027) | DinUge.dk</title>
+    <meta name="description" id="meta-description" content="Hvilken uge er det i dag? Se det aktuelle ugenummer, om det er lige eller ulige uge, og udforsk komplet 3-måneders kalender med ugenumre, helligdage og skoleferier.">
+    <meta name="keywords" content="hvilken uge er det, ugenummer, ugenr, ugenummer i dag, hvilken uge er vi i, kalender med ugenumre, lige eller ulige uge, danske helligdage 2026, skoleferier 2026, kalender 2026, ugeberegner">
     <meta name="author" content="DinUge.dk">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
     <link rel="canonical" href="https://dinuge.dk/">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dinuge.dk/">
-    <meta property="og:title" id="og-title" content="Hvilken uge er det? | DinUge.dk">
-    <meta property="og:description" id="og-desc" content="Minimalistisk nordisk kalender med aktuelle ugenumre, helligdage, skoleferier og nem ICS eksport.">
+    <meta property="og:site_name" content="DinUge.dk">
+    <meta property="og:title" id="og-title" content="Hvilken uge er det? Se ugenummeret lige nu på DinUge.dk">
+    <meta property="og:description" id="og-desc" content="Se det aktuelle ugenummer (lige/ulige uge), datoer og en komplet kalender med danske helligdage og ferier. Hurtigt, simpelt og annoncefrit.">
     <meta property="og:locale" content="da_DK">
+    <meta property="og:locale:alternate" content="en_US">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Hvilken uge er det? Se aktuelt ugenummer | DinUge.dk">
+    <meta name="twitter:description" content="Få svar med det samme: Se ugens nummer, ugedatoer og helligdage på DinUge.dk.">
 
     <!-- Fonts: Inter + JetBrains Mono -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -71,12 +79,77 @@
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebApplication",
-      "name": "DinUge.dk",
-      "url": "https://dinuge.dk/",
-      "description": "Se det aktuelle ugenummer og en 3-måneders glidende kalender med danske helligdage, ferier og nem oprettelse af ICS kalenderinvitationer.",
-      "applicationCategory": "UtilitiesApplication",
-      "operatingSystem": "All"
+      "@graph": [
+        {
+          "@type": "WebApplication",
+          "@id": "https://dinuge.dk/#app",
+          "name": "DinUge.dk",
+          "url": "https://dinuge.dk/",
+          "description": "Danmarks hurtigste og reneste ugenummer-tjeneste. Se det aktuelle ugenummer lige nu, find ud af om det er lige eller ulige uge, og se kalender med danske helligdage og skoleferier.",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "All",
+          "inLanguage": ["da", "en"],
+          "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "DKK"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://dinuge.dk/#website",
+          "url": "https://dinuge.dk/",
+          "name": "DinUge.dk",
+          "description": "Hvilken uge er det? Nuværende ugenummer, kalender og helligdage.",
+          "inLanguage": "da-DK"
+        },
+        {
+          "@type": "FAQPage",
+          "@id": "https://dinuge.dk/#faq",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Hvilken uge er det i dag?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "DinUge.dk viser altid det nøjagtige ugenummer for dags dato i henhold til den officielle internationale ISO 8601-standard, hvor ugen starter med mandag som dag 1."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Er det lige eller ulige uge nu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "På DinUge.dk kan du med det samme se, om den aktuelle uge er en lige uge (f.eks. uge 46, 48, 50) eller en ulige uge (f.eks. uge 45, 47, 49). Dette bruges ofte ved delebørnsordninger, affaldstømning og vagtplaner."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvilke datoer dækker den aktuelle uge over?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "En uge i Danmark løber altid fra mandag til og med søndag. Den 3-måneders glidende kalender på DinUge.dk viser datoerne for alle dage i den pågældende uge."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvorfor har år 2026 53 uger?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Ifølge ISO 8601-standarden har et år 53 uger, hvis den 1. januar er en torsdag, eller hvis et skudår starter på en onsdag. I år 2026 falder den 31. december på en torsdag, hvilket gør 2026 til et år med 53 uger."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Hvad er ISO 8601-standarden for ugenumre?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ISO 8601 fastslår, at uge 1 altid er årets første uge med mindst 4 dage i det nye år, hvilket svarer til den uge, der indeholder årets første torsdag (den 4. januar er altid i uge 1)."
+              }
+            }
+          ]
+        }
+      ]
     }
     </script>
 
@@ -144,12 +217,24 @@
 
         <!-- Focal Point: Det aktuelle ugenummer centreret i rolig nordisk typografi -->
         <section aria-labelledby="current-week-heading" class="border border-linen-200 dark:border-[#272E27] bg-white/70 dark:bg-[#1B201B] rounded-2xl p-8 sm:p-14 text-center shadow-sm backdrop-blur-sm">
+            <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full text-xs font-semibold bg-sage-50 dark:bg-[#202720] text-sage-600 dark:text-sage-300 border border-sage-200/80 dark:border-[#2C382C] mb-4">
+                <span class="w-1.5 h-1.5 rounded-full bg-sage-500 animate-pulse"></span>
+                <span data-i18n="heroBadge">Hvilken uge er det i dag?</span>
+            </span>
             <h1 id="current-week-heading" class="text-6xl sm:text-8xl font-bold tracking-tight text-linen-900 dark:text-linen-50">
                 <span data-i18n="weekPrefix">Uge</span> <span id="hero-week-num" class="text-sage-500 dark:text-sage-300">--</span>
             </h1>
             <p id="hero-date-str" class="text-lg sm:text-xl text-linen-600 dark:text-linen-300 mt-3 font-medium">
                 --
             </p>
+            <div class="mt-4 flex flex-wrap items-center justify-center gap-2 text-xs">
+                <span id="hero-parity-badge" class="px-2.5 py-1 rounded-full bg-linen-100 dark:bg-[#252E25] text-linen-700 dark:text-linen-300 border border-linen-200 dark:border-[#2F3A2F] font-medium">
+                    --
+                </span>
+                <span id="hero-range-badge" class="px-2.5 py-1 rounded-full bg-linen-100 dark:bg-[#252E25] text-linen-600 dark:text-linen-300 border border-linen-200 dark:border-[#2F3A2F]">
+                    --
+                </span>
+            </div>
         </section>
 
         <!-- 3-Måneders Glidende Kalender Vindue -->
@@ -238,6 +323,78 @@
             </h3>
             <div id="period-events-list" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 text-sm">
                 <!-- Fyldes dynamisk af JS baseret på det aktuelle 3-måneders vindue -->
+            </div>
+        </section>
+
+        <!-- SEO Viden & FAQ Sektion (Optimeret til Googles Featured Snippets) -->
+        <section id="faq-section" aria-labelledby="faq-heading" class="border-t border-linen-200 dark:border-[#272E27] pt-10">
+            <div class="max-w-3xl mx-auto">
+                <div class="text-center mb-8">
+                    <span class="text-xs font-semibold uppercase tracking-wider text-sage-600 dark:text-sage-300 block mb-1" data-i18n="faqBadge">Viden &amp; FAQ</span>
+                    <h2 id="faq-heading" class="text-2xl font-bold tracking-tight text-linen-800 dark:text-linen-50" data-i18n="faqHeading">
+                        Ofte stillede spørgsmål om ugenumre og kalenderen
+                    </h2>
+                    <p class="text-xs text-linen-500 dark:text-linen-400 mt-1.5" data-i18n="faqSub">
+                        Alt om det danske ugesystem, ISO 8601-standarden samt lige og ulige uger.
+                    </p>
+                </div>
+
+                <div class="space-y-3 text-sm">
+                    <!-- FAQ 1 -->
+                    <details class="group rounded-xl border border-linen-200 dark:border-[#272E27] bg-white/70 dark:bg-[#1B201B] p-4 transition" open>
+                        <summary class="flex items-center justify-between font-semibold cursor-pointer list-none text-linen-800 dark:text-linen-100">
+                            <span data-i18n="faq1Q">Hvilken uge er det i dag?</span>
+                            <span class="text-linen-400 group-open:rotate-180 transition-transform">▾</span>
+                        </summary>
+                        <p class="mt-2 text-xs leading-relaxed text-linen-600 dark:text-linen-300 border-t border-linen-100 dark:border-[#262D26] pt-2" data-i18n="faq1A">
+                            Øverst på DinUge.dk ser du altid det aktuelle ugenummer for dags dato opdateret i realtid. Vi følger den officielle danske standard (ISO 8601), hvor mandag er ugens første dag og søndag ugens sidste.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group rounded-xl border border-linen-200 dark:border-[#272E27] bg-white/70 dark:bg-[#1B201B] p-4 transition">
+                        <summary class="flex items-center justify-between font-semibold cursor-pointer list-none text-linen-800 dark:text-linen-100">
+                            <span data-i18n="faq2Q">Er det lige eller ulige uge nu?</span>
+                            <span class="text-linen-400 group-open:rotate-180 transition-transform">▾</span>
+                        </summary>
+                        <p class="mt-2 text-xs leading-relaxed text-linen-600 dark:text-linen-300 border-t border-linen-100 dark:border-[#262D26] pt-2" data-i18n="faq2A">
+                            Du kan aflæse direkte under dagens ugenummer, om det er en lige eller ulige uge. Det er særlig praktisk ved delebørnsordninger (7/7-ordninger), skiftende arbejdstider, vagtplaner og afhentning af storskrald eller genbrug.
+                        </p>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group rounded-xl border border-linen-200 dark:border-[#272E27] bg-white/70 dark:bg-[#1B201B] p-4 transition">
+                        <summary class="flex items-center justify-between font-semibold cursor-pointer list-none text-linen-800 dark:text-linen-100">
+                            <span data-i18n="faq3Q">Hvad er ISO 8601-standarden for uger?</span>
+                            <span class="text-linen-400 group-open:rotate-180 transition-transform">▾</span>
+                        </summary>
+                        <p class="mt-2 text-xs leading-relaxed text-linen-600 dark:text-linen-300 border-t border-linen-100 dark:border-[#262D26] pt-2" data-i18n="faq3A">
+                            ISO 8601 er den internationale standard, som Danmark og det meste af verden anvender. Den fastslår, at uge 1 i et givent år altid er den uge, som indeholder årets første torsdag – eller sagt på en anden måde: den uge, hvor mindst 4 dage falder i det nye år (4. januar er altid i uge 1).
+                        </p>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group rounded-xl border border-linen-200 dark:border-[#272E27] bg-white/70 dark:bg-[#1B201B] p-4 transition">
+                        <summary class="flex items-center justify-between font-semibold cursor-pointer list-none text-linen-800 dark:text-linen-100">
+                            <span data-i18n="faq4Q">Hvorfor har år 2026 53 uger?</span>
+                            <span class="text-linen-400 group-open:rotate-180 transition-transform">▾</span>
+                        </summary>
+                        <p class="mt-2 text-xs leading-relaxed text-linen-600 dark:text-linen-300 border-t border-linen-100 dark:border-[#262D26] pt-2" data-i18n="faq4A">
+                            Et almindeligt kalenderår består af 52 uger og 1 dag. Med få års mellemrum (hvert 5. eller 6. år) gør kalenderskævheden, at et år får 53 uger. Det sker, når året enten starter eller slutter på en torsdag – og netop i 2026 falder den 31. december på en torsdag i uge 53!
+                        </p>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group rounded-xl border border-linen-200 dark:border-[#272E27] bg-white/70 dark:bg-[#1B201B] p-4 transition">
+                        <summary class="flex items-center justify-between font-semibold cursor-pointer list-none text-linen-800 dark:text-linen-100">
+                            <span data-i18n="faq5Q">Hvornår er der skoleferie og helligdage?</span>
+                            <span class="text-linen-400 group-open:rotate-180 transition-transform">▾</span>
+                        </summary>
+                        <p class="mt-2 text-xs leading-relaxed text-linen-600 dark:text-linen-300 border-t border-linen-100 dark:border-[#262D26] pt-2" data-i18n="faq5A">
+                            I Danmark er de faste skoleferier Vinterferien (typisk uge 7 på Sjælland/Fyn og uge 8 i Jylland), Påskeferien (ugen op til 2. påskedag), Sommerferien (fra slutningen af juni til primo august), Efterårsferien (altid uge 42) og Juleferien. Se oversigten ovenfor for alle årets officielle datoer.
+                        </p>
+                    </details>
+                </div>
             </div>
         </section>
 
@@ -413,6 +570,9 @@
                 flag: '🇩🇰',
                 code: 'DA',
                 weekPrefix: 'Uge',
+                heroBadge: 'Hvilken uge er det i dag?',
+                evenWeek: 'Lige uge',
+                oddWeek: 'Ulige uge',
                 prevMonth: '← Forrige',
                 todayBtn: 'I dag',
                 nextMonth: 'Næste →',
@@ -433,6 +593,19 @@
                 step4Desc: 'Angiv modtagerens mail for automatisk klargøring i dit mailprogram.',
                 eventsHeading: 'Helligdage & Ferier i denne periode',
                 noEvents: 'Ingen særlige helligdage eller faste skoleferier i dette vindue.',
+                faqBadge: 'Viden & FAQ',
+                faqHeading: 'Ofte stillede spørgsmål om ugenumre og kalenderen',
+                faqSub: 'Alt om det danske ugesystem, ISO 8601-standarden samt lige og ulige uger.',
+                faq1Q: 'Hvilken uge er det i dag?',
+                faq1A: 'Øverst på DinUge.dk ser du altid det aktuelle ugenummer for dags dato opdateret i realtid. Vi følger den officielle danske standard (ISO 8601), hvor mandag er ugens første dag og søndag ugens sidste.',
+                faq2Q: 'Er det lige eller ulige uge nu?',
+                faq2A: 'Du kan aflæse direkte under dagens ugenummer, om det er en lige eller ulige uge. Det er særlig praktisk ved delebørnsordninger (7/7-ordninger), skiftende arbejdstider, vagtplaner og afhentning af storskrald eller genbrug.',
+                faq3Q: 'Hvad er ISO 8601-standarden for uger?',
+                faq3A: 'ISO 8601 er den internationale standard, som Danmark og det meste af verden anvender. Den fastslår, at uge 1 i et givent år altid er den uge, som indeholder årets første torsdag – eller sagt på en anden måde: den uge, hvor mindst 4 dage falder i det nye år (4. januar er altid i uge 1).',
+                faq4Q: 'Hvorfor har år 2026 53 uger?',
+                faq4A: 'Et almindeligt kalenderår består af 52 uger og 1 dag. Med få års mellemrum (hvert 5. eller 6. år) gør kalenderskævheden, at et år får 53 uger. Det sker, når året enten starter eller slutter på en torsdag – og netop i 2026 falder den 31. december på en torsdag i uge 53!',
+                faq5Q: 'Hvornår er der skoleferie og helligdage?',
+                faq5A: 'I Danmark er de faste skoleferier Vinterferien (typisk uge 7 på Sjælland/Fyn og uge 8 i Jylland), Påskeferien (ugen op til 2. påskedag), Sommerferien (fra slutningen af juni til primo august), Efterårsferien (altid uge 42) og Juleferien. Se oversigten ovenfor for alle årets officielle datoer.',
                 modalSub: 'Opret Kalenderaftale',
                 modalHeading: 'Opret begivenhed',
                 modalDateLabel: 'Valgt dato:',
@@ -476,6 +649,9 @@
                 flag: '🇬🇧',
                 code: 'EN',
                 weekPrefix: 'Week',
+                heroBadge: 'What week is it today?',
+                evenWeek: 'Even week',
+                oddWeek: 'Odd week',
                 prevMonth: '← Previous',
                 todayBtn: 'Today',
                 nextMonth: 'Next →',
@@ -496,6 +672,19 @@
                 step4Desc: 'Optionally add an email to compose a ready-to-send invite in your email app.',
                 eventsHeading: 'Holidays & Vacations in this period',
                 noEvents: 'No public holidays or fixed school breaks in this window.',
+                faqBadge: 'Insights & FAQ',
+                faqHeading: 'Frequently Asked Questions about Week Numbers & Calendars',
+                faqSub: 'Everything about the ISO 8601 week system, odd and even weeks, and holiday dates.',
+                faq1Q: 'What week is it today?',
+                faq1A: 'At the top of DinUge.dk you always see the current week number for today updated in real-time. We follow the official international standard (ISO 8601), where Monday is the first day of the week and Sunday is the last.',
+                faq2Q: 'Is it an even or odd week right now?',
+                faq2A: 'You can see whether the current week is even or odd right under today’s week number. This is especially handy for shared parenting (7/7 schedules), shift work rotations, and bi-weekly municipal services.',
+                faq3Q: 'What is the ISO 8601 standard for weeks?',
+                faq3A: 'ISO 8601 is the international standard used across Europe and globally. It specifies that week 1 of any given year is the week containing the year’s first Thursday — meaning the week where at least 4 days fall in the new year (Jan 4 is always in week 1).',
+                faq4Q: 'Why does the year 2026 have 53 weeks?',
+                faq4A: 'A normal calendar year has 52 weeks and 1 day (or 2 in leap years). Every 5 to 6 years, calendar drift causes a 53-week year. This happens when the year begins or ends on a Thursday — and in 2026, December 31 falls on a Thursday in week 53!',
+                faq5Q: 'When are Danish school holidays and public holidays?',
+                faq5A: 'Danish school breaks include Winter Break (Week 7 or 8), Easter Break (the week leading up to Easter Monday), Summer Holiday (end of June to early August), Autumn Break (always Week 42), and Christmas Holiday. See the schedule above for exact dates.',
                 modalSub: 'Create Calendar Event',
                 modalHeading: 'Create event',
                 modalDateLabel: 'Selected date:',
@@ -716,6 +905,16 @@
             document.getElementById('event-email').placeholder = t.phEmail;
         }
 
+        function getWeekSpan(targetDate) {
+            const d = new Date(targetDate);
+            const day = d.getDay() || 7;
+            const monday = new Date(d);
+            monday.setDate(d.getDate() - (day - 1));
+            const sunday = new Date(monday);
+            sunday.setDate(monday.getDate() + 6);
+            return { monday, sunday };
+        }
+
         function updateHero() {
             const t = TRANSLATIONS[currentLocale];
             const currentWeek = getISOWeekNumber(now);
@@ -730,6 +929,28 @@
             } else {
                 document.getElementById('hero-date-str').textContent = 
                     `${dayName} ${now.getDate()}. ${monthName.toLowerCase()} ${now.getFullYear()}`;
+            }
+
+            // Parity Badge (Lige uge / Ulige uge)
+            const parityBadge = document.getElementById('hero-parity-badge');
+            if (parityBadge) {
+                const isEven = (currentWeek % 2 === 0);
+                parityBadge.textContent = isEven ? t.evenWeek : t.oddWeek;
+            }
+
+            // Week Range Badge (f.eks. Mandag 23. nov – Søndag 29. nov)
+            const rangeBadge = document.getElementById('hero-range-badge');
+            if (rangeBadge) {
+                const { monday, sunday } = getWeekSpan(now);
+                if (currentLocale === 'en') {
+                    const monM = t.months[monday.getMonth()].substring(0, 3);
+                    const sunM = t.months[sunday.getMonth()].substring(0, 3);
+                    rangeBadge.textContent = `Mon, ${monM} ${monday.getDate()} – Sun, ${sunM} ${sunday.getDate()}`;
+                } else {
+                    const monM = t.months[monday.getMonth()].toLowerCase().substring(0, 4);
+                    const sunM = t.months[sunday.getMonth()].toLowerCase().substring(0, 4);
+                    rangeBadge.textContent = `Mandag ${monday.getDate()}. ${monM} – Søndag ${sunday.getDate()}. ${sunM}`;
+                }
             }
         }
 
@@ -824,7 +1045,7 @@
                     const weekNum = getISOWeekNumber(weekSampleDate);
                     const weekNumCol = document.createElement('span');
                     weekNumCol.className = 'font-mono text-[10px] text-sage-600 dark:text-sage-300 font-semibold bg-linen-100 dark:bg-[#252E25] py-0.5 rounded-md';
-                    weekNumCol.textContent = `W${weekNum}`;
+                    weekNumCol.textContent = (currentLocale === 'da' ? 'U' : 'W') + weekNum;
                     weekRow.appendChild(weekNumCol);
 
                     for (let dayIndex = 1; dayIndex <= 7; dayIndex++) {
